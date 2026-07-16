@@ -10,6 +10,9 @@ Can be called from a Windows context menu passing a target folder as argv[1];
 that folder is pre-filled as the output directory.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import sys
 import csv
